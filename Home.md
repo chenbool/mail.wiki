@@ -1,1 +1,1 @@
-Welcome to the mail wiki!
+发送邮件
